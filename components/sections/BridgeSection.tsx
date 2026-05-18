@@ -14,6 +14,7 @@ export default function BridgeSection() {
         src="/no1s/photo4.jpg"
         alt="Bridge Section"
         fill
+        sizes="100vw"
         className="object-cover opacity-20"
         draggable={false}
         onContextMenu={(e) => e.preventDefault()}

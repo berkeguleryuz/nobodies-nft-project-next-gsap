@@ -72,14 +72,14 @@ export default function StorySection() {
                 />
                 <div className="space-y-4">
                   <h3 className="text-xl font-bold text-white mb-3 font-iceland">
-                    NOBODIES is a collection of 2,424 digital shadows born from
+                    NOBODIES is a collection of 1,111 digital shadows born from
                     the void - faceless, nameless, but pulsing with untold
                     potential.
                   </h3>
                   <p className="text-gray-300 leading-relaxed font-raleway">
                     In a world obsessed with identity, we embrace the power of
                     the unseen, where each NFT becomes a vessel for collective
-                    stories waiting to unfold.
+                    stories waiting to unfold. 
                   </p>
                   <p>The forgotten are rising; </p>
                   <p>will you stand among them when the void calls? ⚫️</p>
