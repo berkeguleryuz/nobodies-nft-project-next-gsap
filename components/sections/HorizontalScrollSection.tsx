@@ -93,6 +93,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/photo2.jpg"
                     alt="Forgotten Entity"
                     fill
+                    sizes="320px"
                     className="object-cover transition-all duration-700"
                   />
                   <div className="absolute inset-0" />
@@ -111,6 +112,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/vector-item.svg"
                     alt="Vector Element"
                     fill
+                    sizes="96px"
                     className="object-contain"
                   />
                 </div>
@@ -134,6 +136,7 @@ export default function HorizontalScrollSection() {
                         src="/no1s/logo.jpg"
                         alt="Status Icon"
                         fill
+                        sizes="40px"
                         className="object-cover rounded-full"
                       />
                     </div>
@@ -146,9 +149,9 @@ export default function HorizontalScrollSection() {
                       </span>
                       <Link
                         target="_blank"
-                        href="https://x.com/0xNarb"
+                        href="https://x.com/No1s_NFT"
                         className="text-xs text-black-force">
-                        https://x.com/0xNarb
+                        https://x.com/No1s_NFT
                       </Link>
                     </div>
                     <div className="w-full bg-black/20 rounded-full h-1.5">
@@ -196,6 +199,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/photo5.jpg"
                     alt="Forgotten Entity"
                     fill
+                    sizes="320px"
                     className="object-cover transition-all duration-700"
                   />
                   <div className="absolute inset-0" />
@@ -214,6 +218,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/vector-item.svg"
                     alt="Vector Element"
                     fill
+                    sizes="96px"
                     className="object-contain"
                   />
                 </div>
@@ -237,6 +242,7 @@ export default function HorizontalScrollSection() {
                         src="/no1s/logo.jpg"
                         alt="Status Icon"
                         fill
+                        sizes="40px"
                         className="object-cover rounded-full"
                       />
                     </div>
@@ -249,9 +255,9 @@ export default function HorizontalScrollSection() {
                       </span>
                       <Link
                         target="_blank"
-                        href="https://x.com/kelley_h_b"
+                        href="https://x.com/No1s_NFT"
                         className="text-xs text-black-force">
-                        https://x.com/kelley_h_b
+                        https://x.com/No1s_NFT
                       </Link>
                     </div>
                     <div className="w-full bg-black/20 rounded-full h-1.5">
@@ -299,6 +305,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/photo8.jpg"
                     alt="Forgotten Entity"
                     fill
+                    sizes="320px"
                     className="object-cover transition-all duration-700"
                   />
                   <div className="absolute inset-0" />
@@ -317,6 +324,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/vector-item.svg"
                     alt="Vector Element"
                     fill
+                    sizes="96px"
                     className="object-contain"
                   />
                 </div>
@@ -340,6 +348,7 @@ export default function HorizontalScrollSection() {
                         src="/no1s/logo.jpg"
                         alt="Status Icon"
                         fill
+                        sizes="40px"
                         className="object-cover rounded-full"
                       />
                     </div>
@@ -352,9 +361,9 @@ export default function HorizontalScrollSection() {
                       </span>
                       <Link
                         target="_blank"
-                        href="https://x.com/"
+                        href="https://x.com/No1s_NFT"
                         className="text-xs text-black-force">
-                        undefined, yet
+                        https://x.com/No1s_NFT
                       </Link>
                     </div>
                     <div className="w-full bg-black/20 rounded-full h-1.5">
@@ -402,6 +411,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/photo8.jpg"
                     alt="Forgotten Entity"
                     fill
+                    sizes="320px"
                     className="object-cover transition-all duration-700"
                   />
                   <div className="absolute inset-0" />
@@ -420,6 +430,7 @@ export default function HorizontalScrollSection() {
                     src="/no1s/vector-item.svg"
                     alt="Vector Element"
                     fill
+                    sizes="96px"
                     className="object-contain"
                   />
                 </div>
@@ -427,7 +438,7 @@ export default function HorizontalScrollSection() {
 
               <div className="space-y-8">
                 <h3 className="panel-title text-large font-orbitron text-gradient-cyber">
-                  ?????<span className="font-mono">|</span>N1
+                  ?????
                 </h3>
 
                 <div className="info-card cyber-card p-8 space-y-8">
@@ -443,6 +454,7 @@ export default function HorizontalScrollSection() {
                         src="/no1s/logo.jpg"
                         alt="Status Icon"
                         fill
+                        sizes="40px"
                         className="object-cover rounded-full"
                       />
                     </div>

@@ -83,6 +83,8 @@ export default function HeroSection() {
             src="/no1s/photo.jpg"
             alt="Background Entity 1"
             fill
+            priority
+            sizes="(min-width: 1024px) 384px, 320px"
             className="object-cover filter grayscale opacity-40"
           />
           <div className="absolute inset-0 flex items-center justify-center text-black opacity-50">
@@ -95,6 +97,7 @@ export default function HeroSection() {
             src="/no1s/photo1.jpg"
             alt="Background Entity 2"
             fill
+            sizes="(min-width: 1024px) 320px, 256px"
             className="object-cover filter grayscale opacity-30"
           />
           <div className="absolute inset-0 flex items-center justify-center text-black opacity-40">
@@ -107,6 +110,7 @@ export default function HeroSection() {
             src="/no1s/vector-item.svg"
             alt="Vector Element"
             fill
+            sizes="(min-width: 1024px) 80px, 64px"
             className="object-contain"
           />
           <div className="absolute -inset-4 text-black opacity-30">
@@ -118,6 +122,7 @@ export default function HeroSection() {
             src="/no1s/vector-item.svg"
             alt="Vector Element"
             fill
+            sizes="(min-width: 1024px) 80px, 64px"
             className="object-contain"
           />
           <div className="absolute -inset-4 text-black opacity-30">
@@ -133,6 +138,7 @@ export default function HeroSection() {
               src="/no1s/logo.jpg"
               alt="Nobodies Logo"
               fill
+              sizes="192px"
               className="object-cover rounded-full shadow-2xl border-4 border-black/20"
             />
             <div className="absolute inset-0 rounded-full bg-gradient-to-r from-transparent via-white/10 to-transparent animate-pulse"/>

@@ -9,58 +9,58 @@ import {
   Sparkles,
 } from "lucide-react";
 
-const HowMint = () => {
-  const steps = [
-    {
-      id: "01",
-      title: "Connect Wallet & Mint",
-      description:
-        "Connect your Web3 wallet and mint your Nobodies NFT to join the collective. Each NFT grants you unique access to our ecosystem.",
-      image: "/no1s/photo1.jpg",
-      icon: <Wallet className="w-8 h-8" />,
-      color: "bg-gray-900/60",
-      hoverColor: "hover:bg-gray-900/60",
-      textColor: "text-slate-300",
-      borderColor: "border-gray-900/50",
-    },
-    {
-      id: "02",
-      title: "Join The Community",
-      description:
-        "Become part of the Nobodies collective. Access exclusive channels, events, and collaborate with fellow members in our digital realm.",
-      image: "/no1s/photo3.jpg",
-      icon: <Users className="w-8 h-8" />,
-      color: "bg-gray-900/60",
-      hoverColor: "hover:bg-gray-900/60",
-      textColor: "text-slate-300",
-      borderColor: "border-gray-900/50",
-    },
-    {
-      id: "03",
-      title: "Participate & Create",
-      description:
-        "Engage in activities, create content, and contribute to the ecosystem. Your participation shapes the future of the collective.",
-      image: "/no1s/photo5.jpg",
-      icon: <Activity className="w-8 h-8" />,
-      color: "bg-gray-900/60",
-      hoverColor: "hover:bg-gray-900/60",
-      textColor: "text-slate-300",
-      borderColor: "border-gray-900/50",
-    },
-    {
-      id: "04",
-      title: "Unlock Rewards",
-      description:
-        "Earn tokens, unlock exclusive perks, and gain access to special drops. Your journey as a No1 leads to endless possibilities.",
-      image: "/no1s/photo7.jpg",
-      icon: <Trophy className="w-8 h-8" />,
-      color: "bg-gray-900/60",
-      hoverColor: "hover:bg-gray-900/20",
-      textColor: "text-slate-300",
-      borderColor: "border-gray-900/50",
-    },
-  ];
+const steps = [
+  {
+    id: "01",
+    title: "Connect Wallet & Mint",
+    description:
+      "Connect your Web3 wallet and mint your Nobodies NFT to join the collective. Each NFT grants you unique access to our ecosystem.",
+    image: "/no1s/photo1.jpg",
+    icon: <Wallet className="w-8 h-8" />,
+    color: "bg-gray-900/60",
+    hoverColor: "hover:bg-gray-900/60",
+    textColor: "text-slate-300",
+    borderColor: "border-gray-900/50",
+  },
+  {
+    id: "02",
+    title: "Join The Community",
+    description:
+      "Become part of the Nobodies collective. Access exclusive channels, events, and collaborate with fellow members in our digital realm.",
+    image: "/no1s/photo3.jpg",
+    icon: <Users className="w-8 h-8" />,
+    color: "bg-gray-900/60",
+    hoverColor: "hover:bg-gray-900/60",
+    textColor: "text-slate-300",
+    borderColor: "border-gray-900/50",
+  },
+  {
+    id: "03",
+    title: "Participate & Create",
+    description:
+      "Engage in activities, create content, and contribute to the ecosystem. Your participation shapes the future of the collective.",
+    image: "/no1s/photo5.jpg",
+    icon: <Activity className="w-8 h-8" />,
+    color: "bg-gray-900/60",
+    hoverColor: "hover:bg-gray-900/60",
+    textColor: "text-slate-300",
+    borderColor: "border-gray-900/50",
+  },
+  {
+    id: "04",
+    title: "Unlock Rewards",
+    description:
+      "Earn tokens, unlock exclusive perks, and gain access to special drops. Your journey as a No1 leads to endless possibilities.",
+    image: "/no1s/photo7.jpg",
+    icon: <Trophy className="w-8 h-8" />,
+    color: "bg-gray-900/60",
+    hoverColor: "hover:bg-gray-900/20",
+    textColor: "text-slate-300",
+    borderColor: "border-gray-900/50",
+  },
+];
 
+const HowMint = () => {
   return (
     <div id="how" className="relative min-h-screen overflow-hidden">
       <div className="relative z-10 container mx-auto px-6 py-20">

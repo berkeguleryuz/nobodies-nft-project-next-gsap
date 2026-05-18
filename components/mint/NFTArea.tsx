@@ -1,8 +1,12 @@
 "use client";
 import { Zap, Users, Trophy } from "lucide-react";
-import TypewriterComponent from "typewriter-effect";
+import dynamic from "next/dynamic";
 import React from "react";
 import Image from "next/image";
+
+const TypewriterComponent = dynamic(() => import("typewriter-effect"), {
+  ssr: false,
+});
 import Mint from "./Mint";
 import { useActiveWallet } from "thirdweb/react";
 

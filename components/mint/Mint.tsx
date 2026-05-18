@@ -28,6 +28,21 @@ const contract = getContract({
   address: NO1S_CONTRACT_ADDRESS,
 });
 
+const formatPrice = (price: bigint, decimals: number = 18) => {
+  const divisor = BigInt(10) ** BigInt(decimals);
+  const whole = price / divisor;
+  const fraction = price % divisor;
+
+  if (fraction === BigInt(0)) {
+    return whole.toString();
+  }
+
+  const fractionStr = fraction.toString().padStart(decimals, "0");
+  const trimmedFraction = fractionStr.replace(/0+$/, "");
+
+  return trimmedFraction ? `${whole}.${trimmedFraction}` : whole.toString();
+};
+
 const Mint = () => {
   const account = useActiveAccount();
   const [quantity, setQuantity] = useState(1);
@@ -55,21 +70,6 @@ const Mint = () => {
   const currentSupply = totalMinted || BigInt(0);
   const isSoldOut =
     currentSupply >= maxClaimableSupply && maxClaimableSupply > 0;
-
-  const formatPrice = (price: bigint, decimals: number = 18) => {
-    const divisor = BigInt(10 ** decimals);
-    const whole = price / divisor;
-    const fraction = price % divisor;
-
-    if (fraction === BigInt(0)) {
-      return whole.toString();
-    }
-
-    const fractionStr = fraction.toString().padStart(decimals, "0");
-    const trimmedFraction = fractionStr.replace(/0+$/, "");
-
-    return trimmedFraction ? `${whole}.${trimmedFraction}` : whole.toString();
-  };
 
   const displayPrice = formatPrice(totalPrice, 18);
 
@@ -112,7 +112,7 @@ const Mint = () => {
               <div className="flex gap-5 justify-start items-center">
                 <button
                   className="text-2xl font-bold w-8 h-8 flex items-center justify-center border rounded hover:bg-gray-100"
-                  onClick={() => setQuantity(Math.max(1, quantity - 1))}
+                  onClick={() => setQuantity((q) => Math.max(1, q - 1))}
                   disabled={quantity <= 1}>
                   -
                 </button>
@@ -124,7 +124,7 @@ const Mint = () => {
                 <button
                   className="text-2xl font-bold w-8 h-8 flex items-center justify-center border rounded hover:bg-gray-100"
                   onClick={() =>
-                    setQuantity(Math.min(maxQuantity, quantity + 1))
+                    setQuantity((q) => Math.min(maxQuantity, q + 1))
                   }
                   disabled={quantity >= maxQuantity}>
                   +

@@ -6,7 +6,7 @@ export default function FooterSection() {
     <footer className="relative pt-4 px-4 text-center border-t border-black/10">
       <div className="max-w-4xl mx-auto">
         <p className="text-medium text-white">
-          © 2025 Nobodies. All rights reserved.
+          © 2026 Nobodies. All rights reserved.
         </p>
         <p className="text-3xl -mt-2 italic text-black">
           From nothing. 
