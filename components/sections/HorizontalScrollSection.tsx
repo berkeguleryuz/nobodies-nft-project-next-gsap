@@ -118,7 +118,7 @@ export default function HorizontalScrollSection() {
 
               <div className="space-y-8">
                 <h3 className="panel-title text-large font-orbitron text-gradient-cyber">
-                  Narb<span className="font-mono">|</span>N1
+                  ?????
                 </h3>
 
                 <div className="info-card cyber-card p-8 space-y-8">
@@ -221,7 +221,7 @@ export default function HorizontalScrollSection() {
 
               <div className="space-y-8">
                 <h3 className="panel-title text-large font-orbitron text-gradient-cyber">
-                  Hunter<span className="font-mono">|</span>N1
+                  ?????
                 </h3>
 
                 <div className="info-card cyber-card p-8 space-y-8">
@@ -324,7 +324,7 @@ export default function HorizontalScrollSection() {
 
               <div className="space-y-8">
                 <h3 className="panel-title text-large font-orbitron text-gradient-cyber">
-                  ?????<span className="font-mono">|</span>N1
+                  ?????
                 </h3>
 
                 <div className="info-card cyber-card p-8 space-y-8">
