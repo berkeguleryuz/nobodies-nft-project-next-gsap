@@ -79,7 +79,7 @@ export default function StorySection() {
                   <p className="text-gray-300 leading-relaxed font-raleway">
                     In a world obsessed with identity, we embrace the power of
                     the unseen, where each NFT becomes a vessel for collective
-                    stories waiting to unfold.
+                    stories waiting to unfold. 
                   </p>
                   <p>The forgotten are rising; </p>
                   <p>will you stand among them when the void calls? ⚫️</p>
