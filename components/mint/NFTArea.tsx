@@ -130,13 +130,14 @@ const NFTArea = () => {
                 </div>
 
                 <div className="relative mb-6 group">
-                  <div className="relative overflow-hidden rounded-2xl">
+                  <div className="relative h-80 overflow-hidden rounded-2xl">
                     <Image
-                      className="w-full h-80 object-cover"
+                      className="object-cover"
                       src="/no1s/photo5.jpg"
                       alt="No1s NFT"
-                      height={320}
-                      width={320}
+                      fill
+                      priority
+                      sizes="(min-width: 768px) 320px, 100vw"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
                   </div>

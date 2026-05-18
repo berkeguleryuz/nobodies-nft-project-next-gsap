@@ -16,8 +16,10 @@ import { createThirdwebClient } from "thirdweb";
 import { NO1S_CONTRACT_ADDRESS, tokenId } from "@/lib/settings";
 import { cn } from "@/lib/utils";
 
+// Mint şu an pasif. Vercel'de NEXT_PUBLIC_THIRDWEB_CLIENT_ID tanımlı
+// olmadığında build prerender sırasında patlamasın diye placeholder fallback.
 const client = createThirdwebClient({
-  clientId: process.env.NEXT_PUBLIC_THIRDWEB_CLIENT_ID!,
+  clientId: process.env.NEXT_PUBLIC_THIRDWEB_CLIENT_ID || "placeholder",
 });
 
 const chain = defineChain(1);
